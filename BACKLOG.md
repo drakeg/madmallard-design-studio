@@ -32,3 +32,5 @@ Sprint 1 progress: undo/redo history (100 checkpoints) for shape creation, dragg
 Sprint 1 pan controls implemented; next prioritize persistent save/open and browser interaction tests.
 
 Project file MVP: versioned JSON save/open with validation and replacement confirmation implemented; native file dialogs and Rust model integration remain outstanding.
+
+White-label P0: centralized identity and theme, customer logo/favicon, deployment-level defaults, branded native installer and package identity, integration attribution/license audit, accessible contrast and end-to-end verification. First slice: device-local product name and accent; remaining items open.

@@ -22,3 +22,5 @@ No release has been published yet.
 - Sprint 1: zoom-aware canvas panning with Space/middle-mouse drag and reset view (pending PR).
 
 - Add versioned canvas JSON project download and import with invalid-file rejection.
+
+- Add local branding settings for product name and accent color.

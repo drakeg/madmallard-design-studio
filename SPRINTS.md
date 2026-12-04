@@ -39,3 +39,5 @@ Sprint 1 increment: command history implemented for shape creation, dragging, ke
 Sprint 1: canvas panning via middle-mouse or Space + drag, plus reset view control (pending PR).
 
 Early Sprint 3 vertical slice: portable canvas JSON save/open, pending CI and interactive round-trip verification. Sprint 1 interaction testing remains open.
+
+White-label foundation increment: editable local product name and accent, shared configuration and document title. Next: logo, deployment profiles, packaging and verification. No full white-label completion claimed.

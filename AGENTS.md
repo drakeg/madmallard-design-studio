@@ -15,3 +15,6 @@ Keep README, AGENTS, CONTRIBUTING, SPRINTS, BACKLOG, RELEASES, CHANGELOG, SECURI
 ## README badge standard
 
 Maintain compact Shields.io badge rows immediately under the root README title. Derive languages, frameworks, verified major versions, deployment support and CI workflows from actual tracked manifests and workflows. Never imply an unverified license, release, Docker deployment or security pass. Use dynamic GitHub Actions, issue, PR, license and release badges only when the corresponding resource exists. Make badges clickable, preserve existing documentation, and avoid duplicates. Revisit badges whenever dependencies, workflows, licensing, deployment or releases change. Run `python3 scripts/validate_readme_badges.py` as part of documentation checks. If `drakeg/madmallard-repository-standards` becomes available, reconcile these rules with its centralized standard.
+
+## White-label integration standard
+Centralize product identity and theme configuration. New integrations must document branding, authentication, redistribution/license obligations and upgrade compatibility. Preserve mandatory notices. Never claim full white-label support until web, native packaging and integrated workflows are verified.
