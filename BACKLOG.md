@@ -34,3 +34,5 @@ Sprint 1 pan controls implemented; next prioritize persistent save/open and brow
 Project file MVP: versioned JSON save/open with validation and replacement confirmation implemented; native file dialogs and Rust model integration remain outstanding.
 
 White-label P0: centralized identity and theme, customer logo/favicon, deployment-level defaults, branded native installer and package identity, integration attribution/license audit, accessible contrast and end-to-end verification. First slice: device-local product name and accent; remaining items open.
+
+Portable branding increment: versioned JSON import/export of saved product name and accent, bounded validation and explicit apply after import. Logo assets, deployment defaults and native packaging remain open.

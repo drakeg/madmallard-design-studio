@@ -41,3 +41,5 @@ Sprint 1: canvas panning via middle-mouse or Space + drag, plus reset view contr
 Early Sprint 3 vertical slice: portable canvas JSON save/open, pending CI and interactive round-trip verification. Sprint 1 interaction testing remains open.
 
 White-label foundation increment: editable local product name and accent, shared configuration and document title. Next: logo, deployment profiles, packaging and verification. No full white-label completion claimed.
+
+Portable branding increment: versioned JSON import/export of saved product name and accent, bounded validation and explicit apply after import. Logo assets, deployment defaults and native packaging remain open.
