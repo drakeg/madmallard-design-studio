@@ -1,6 +1,6 @@
 <script lang="ts">
   import { parseProject, type Shape } from "./project";
-  import { defaultBrand, loadBrand, saveBrand } from "./branding";
+  import { defaultBrand, loadBrand, saveBrand, serializeBrand, parseBrandProfile } from "./branding";
   let brand = $state(loadBrand());
   let draftName = $state(brand.name);
   let draftAccent = $state(brand.accent);
@@ -13,6 +13,24 @@
       draftName = brand.name; draftAccent = brand.accent;
       brandStatus = 'Brand saved on this device.';
     } catch (error) { brandStatus = error instanceof Error ? error.message : 'Unable to save brand.'; }
+  }
+  function exportBrand() {
+    const url = URL.createObjectURL(new Blob([serializeBrand(brand)], {type:'application/json'}));
+    const link = document.createElement('a');
+    link.href = url; link.download = 'brand.mmds.json'; link.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    brandStatus = 'Saved brand profile download requested.';
+  }
+  async function importBrand(event: Event) {
+    const input = event.currentTarget as HTMLInputElement;
+    const file = input.files?.[0]; input.value = '';
+    if (!file) return;
+    try {
+      if (file.size > 16384) throw new Error('Brand profile exceeds 16 KB.');
+      const imported = parseBrandProfile(await file.text());
+      draftName = imported.name; draftAccent = imported.accent;
+      brandStatus = 'Profile loaded. Select Apply brand to save it.';
+    } catch (error) { brandStatus = error instanceof Error ? error.message : 'Unable to import profile.'; }
   }
   let tool = $state<'Select' | 'Rectangle' | 'Ellipse'>('Select');
   let zoom = $state(100);
@@ -139,6 +157,8 @@
       <label>Accent color <input type="color" bind:value={draftAccent}/></label>
       <button onclick={() => applyBrand()}>Apply brand</button>
       <button onclick={() => applyBrand(true)}>Restore defaults</button>
+      <button onclick={exportBrand}>Export saved brand</button>
+      <label>Import brand profile <input type="file" accept=".json,application/json" onchange={importBrand}/></label>
       <span role="status">{brandStatus}</span>
     </section>
   {/if}
