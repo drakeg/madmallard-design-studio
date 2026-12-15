@@ -24,3 +24,5 @@ No release has been published yet.
 - Add versioned canvas JSON project download and import with invalid-file rejection.
 
 - Add local branding settings for product name and accent color.
+
+Portable branding increment: versioned JSON import/export of saved product name and accent, bounded validation and explicit apply after import. Logo assets, deployment defaults and native packaging remain open.
